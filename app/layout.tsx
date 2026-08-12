@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 const SITE_URL = "https://freakyapple.peaceno.de";
-const OG_IMAGE_URL = `${SITE_URL}/og.png`;
+const OG_IMAGE_URL = `${SITE_URL}/og-v2.png`;
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),

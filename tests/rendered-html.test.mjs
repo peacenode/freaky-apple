@@ -20,7 +20,7 @@ test("prerenders the Freaky Apple release page", async () => {
   );
   assert.match(
     html,
-    /<meta(?=[^>]*property="og:image")(?=[^>]*content="https:\/\/freakyapple\.peaceno\.de\/og\.png")[^>]*>/i,
+    /<meta(?=[^>]*property="og:image")(?=[^>]*content="https:\/\/freakyapple\.peaceno\.de\/og-v2\.png")[^>]*>/i,
   );
   assert.match(
     html,
@@ -28,7 +28,7 @@ test("prerenders the Freaky Apple release page", async () => {
   );
   assert.match(
     html,
-    /<meta(?=[^>]*name="twitter:image")(?=[^>]*content="https:\/\/freakyapple\.peaceno\.de\/og\.png")[^>]*>/i,
+    /<meta(?=[^>]*name="twitter:image")(?=[^>]*content="https:\/\/freakyapple\.peaceno\.de\/og-v2\.png")[^>]*>/i,
   );
 
   const installAction = html.match(
@@ -60,7 +60,7 @@ test("ships the public pet and manual download", async () => {
     access(new URL("out/favicon.ico", root)),
     access(new URL("out/favicon.png", root)),
     access(new URL("out/apple-touch-icon.png", root)),
-    access(new URL("out/og.png", root)),
+    access(new URL("out/og-v2.png", root)),
     access(new URL("source/freaky-apple/validation.json", root)),
   ]);
 
